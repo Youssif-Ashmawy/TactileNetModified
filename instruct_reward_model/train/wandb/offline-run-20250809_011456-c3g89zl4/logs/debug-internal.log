@@ -1,0 +1,8 @@
+{"time":"2025-08-09T01:14:56.46261178-04:00","level":"INFO","msg":"stream: starting","core version":"0.19.11","symlink path":"/home/student/khan/youssif/instruct_reward_model/scripts/train/wandb/offline-run-20250809_011456-c3g89zl4/logs/debug-core.log"}
+{"time":"2025-08-09T01:14:56.567071593-04:00","level":"WARN","msg":"GraphQL client is nil, skipping feature loading"}
+{"time":"2025-08-09T01:14:56.567378616-04:00","level":"INFO","msg":"created new stream","id":"c3g89zl4"}
+{"time":"2025-08-09T01:14:56.567499861-04:00","level":"INFO","msg":"stream: started","id":"c3g89zl4"}
+{"time":"2025-08-09T01:14:56.567780064-04:00","level":"INFO","msg":"writer: Do: started","stream_id":"c3g89zl4"}
+{"time":"2025-08-09T01:14:56.568181792-04:00","level":"INFO","msg":"handler: started","stream_id":"c3g89zl4"}
+{"time":"2025-08-09T01:14:56.568270071-04:00","level":"INFO","msg":"sender: started","stream_id":"c3g89zl4"}
+{"time":"2025-08-09T01:14:56.580636467-04:00","level":"INFO","msg":"Starting system monitor"}

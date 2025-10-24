@@ -1,0 +1,13 @@
+{"time":"2025-08-12T11:48:34.037629902-04:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpic0z_k92/port-667285.txt","pid":667285,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-08-12T11:48:34.04743948-04:00","level":"INFO","msg":"Will exit if parent process dies.","ppid":667285}
+{"time":"2025-08-12T11:48:34.047292814-04:00","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":38777,"Zone":""}}
+{"time":"2025-08-12T11:48:34.201968968-04:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:48:38.614357051-04:00","level":"INFO","msg":"handleInformInit: received","streamId":"galluc9m","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:48:38.724869432-04:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"galluc9m","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:51:02.004876443-04:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:51:02.005151896-04:00","level":"INFO","msg":"connection: closing","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:51:02.005254702-04:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-08-12T11:51:02.005677379-04:00","level":"INFO","msg":"connection: closed successfully","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:51:02.007480952-04:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:51:02.007673713-04:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"127.0.0.1:56316"}
+{"time":"2025-08-12T11:51:02.007744113-04:00","level":"INFO","msg":"server is closed"}

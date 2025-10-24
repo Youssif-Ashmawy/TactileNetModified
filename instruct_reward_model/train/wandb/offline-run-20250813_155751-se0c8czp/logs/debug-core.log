@@ -1,0 +1,13 @@
+{"time":"2025-08-13T15:57:49.034177393-04:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp713gxzif/port-700680.txt","pid":700680,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-08-13T15:57:49.055451575-04:00","level":"INFO","msg":"Will exit if parent process dies.","ppid":700680}
+{"time":"2025-08-13T15:57:49.055432858-04:00","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":41533,"Zone":""}}
+{"time":"2025-08-13T15:57:49.201840087-04:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T15:57:51.411305231-04:00","level":"INFO","msg":"handleInformInit: received","streamId":"se0c8czp","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T15:57:51.522795781-04:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"se0c8czp","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T19:30:31.209643377-04:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T19:30:31.210050692-04:00","level":"INFO","msg":"connection: closing","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T19:30:31.210253511-04:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-08-13T19:30:31.210483708-04:00","level":"INFO","msg":"connection: closed successfully","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T19:30:31.212099558-04:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T19:30:31.212159342-04:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"127.0.0.1:48302"}
+{"time":"2025-08-13T19:30:31.212233653-04:00","level":"INFO","msg":"server is closed"}

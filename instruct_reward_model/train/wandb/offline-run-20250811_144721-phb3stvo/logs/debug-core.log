@@ -1,0 +1,13 @@
+{"time":"2025-08-11T14:47:18.899174146-04:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpyrgdqhqr/port-625695.txt","pid":625695,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-08-11T14:47:18.907031845-04:00","level":"INFO","msg":"Will exit if parent process dies.","ppid":625695}
+{"time":"2025-08-11T14:47:18.906954182-04:00","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":33971,"Zone":""}}
+{"time":"2025-08-11T14:47:19.068011731-04:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T14:47:21.868608043-04:00","level":"INFO","msg":"handleInformInit: received","streamId":"phb3stvo","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T14:47:21.977627995-04:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"phb3stvo","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T15:18:57.108668055-04:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T15:18:57.109139624-04:00","level":"INFO","msg":"connection: closing","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T15:18:57.109408932-04:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-08-11T15:18:57.109658684-04:00","level":"INFO","msg":"connection: closed successfully","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T15:18:57.111785213-04:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T15:18:57.111908972-04:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"127.0.0.1:51200"}
+{"time":"2025-08-11T15:18:57.111986915-04:00","level":"INFO","msg":"server is closed"}

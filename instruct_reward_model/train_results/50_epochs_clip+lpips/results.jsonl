@@ -1,0 +1,1 @@
+{"run_name": "50_epochs_clip+lpips", "loss_type": "reward_weighted_mse", "reward_type": "clip+lpips", "num_epochs": 50, "total_time_sec": 21065.94, "final_loss": 0.24078816175460815, "timestamp": "2025-08-15T17:26:47.761168"}

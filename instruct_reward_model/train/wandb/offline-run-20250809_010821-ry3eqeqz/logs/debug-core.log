@@ -1,0 +1,13 @@
+{"time":"2025-08-09T01:08:19.352088858-04:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmpxi_rbusa/port-588642.txt","pid":588642,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-08-09T01:08:19.359438131-04:00","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":34617,"Zone":""}}
+{"time":"2025-08-09T01:08:19.359662462-04:00","level":"INFO","msg":"Will exit if parent process dies.","ppid":588642}
+{"time":"2025-08-09T01:08:19.524454127-04:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:21.940868876-04:00","level":"INFO","msg":"handleInformInit: received","streamId":"ry3eqeqz","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:22.053347921-04:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"ry3eqeqz","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:27.072420987-04:00","level":"INFO","msg":"handleInformTeardown: server teardown initiated","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:27.072665432-04:00","level":"INFO","msg":"connection: closing","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:27.072765445-04:00","level":"INFO","msg":"server is shutting down"}
+{"time":"2025-08-09T01:08:27.073113255-04:00","level":"INFO","msg":"connection: closed successfully","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:27.074688598-04:00","level":"INFO","msg":"handleInformTeardown: server shutdown complete","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:27.074738605-04:00","level":"INFO","msg":"connection: ManageConnectionData: connection closed","id":"127.0.0.1:57032"}
+{"time":"2025-08-09T01:08:27.074777716-04:00","level":"INFO","msg":"server is closed"}

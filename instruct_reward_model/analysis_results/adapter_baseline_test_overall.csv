@@ -1,0 +1,4 @@
+model,score
+baseline_only,29.09590872402849
+adapter_only,28.908270605679217
+both_together,28.850005314267914

@@ -1,0 +1,15 @@
+{"time":"2025-08-13T15:57:51.416933592-04:00","level":"INFO","msg":"stream: starting","core version":"0.19.11","symlink path":"/home/student/khan/youssif/instruct_reward_model/train/wandb/offline-run-20250813_155751-se0c8czp/logs/debug-core.log"}
+{"time":"2025-08-13T15:57:51.522160226-04:00","level":"WARN","msg":"GraphQL client is nil, skipping feature loading"}
+{"time":"2025-08-13T15:57:51.522568378-04:00","level":"INFO","msg":"created new stream","id":"se0c8czp"}
+{"time":"2025-08-13T15:57:51.5227346-04:00","level":"INFO","msg":"stream: started","id":"se0c8czp"}
+{"time":"2025-08-13T15:57:51.523001673-04:00","level":"INFO","msg":"writer: Do: started","stream_id":"se0c8czp"}
+{"time":"2025-08-13T15:57:51.523221533-04:00","level":"INFO","msg":"sender: started","stream_id":"se0c8czp"}
+{"time":"2025-08-13T15:57:51.523886421-04:00","level":"INFO","msg":"handler: started","stream_id":"se0c8czp"}
+{"time":"2025-08-13T15:57:51.532902359-04:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-08-13T19:30:31.2101088-04:00","level":"INFO","msg":"stream: closing","id":"se0c8czp"}
+{"time":"2025-08-13T19:30:31.210316089-04:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-08-13T19:30:31.210587073-04:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-08-13T19:30:31.211415671-04:00","level":"INFO","msg":"handler: closed","stream_id":"se0c8czp"}
+{"time":"2025-08-13T19:30:31.211592789-04:00","level":"INFO","msg":"sender: closed","stream_id":"se0c8czp"}
+{"time":"2025-08-13T19:30:31.211481322-04:00","level":"INFO","msg":"writer: Close: closed","stream_id":"se0c8czp"}
+{"time":"2025-08-13T19:30:31.211855672-04:00","level":"INFO","msg":"stream: closed","id":"se0c8czp"}

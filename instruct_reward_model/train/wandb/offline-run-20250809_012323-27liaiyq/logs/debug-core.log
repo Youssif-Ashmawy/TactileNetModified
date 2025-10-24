@@ -1,0 +1,7 @@
+{"time":"2025-08-09T01:23:22.715324712-04:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp9xlm6qaj/port-590588.txt","pid":590588,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-08-09T01:23:22.72052482-04:00","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":33429,"Zone":""}}
+{"time":"2025-08-09T01:23:22.720665341-04:00","level":"INFO","msg":"Will exit if parent process dies.","ppid":590588}
+{"time":"2025-08-09T01:23:22.885959433-04:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:39760"}
+{"time":"2025-08-09T01:23:23.872367713-04:00","level":"INFO","msg":"handleInformInit: received","streamId":"27liaiyq","id":"127.0.0.1:39760"}
+{"time":"2025-08-09T01:23:23.984596065-04:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"27liaiyq","id":"127.0.0.1:39760"}
+{"time":"2025-08-09T01:32:58.366379448-04:00","level":"INFO","msg":"Parent process exited, terminating service process."}
