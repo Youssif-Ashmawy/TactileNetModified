@@ -17,6 +17,13 @@ pip install -r requirements.txt
 # 3) Download the pix2pix baseline (REQUIRED BEFORE RUNNING TESTS/ANALYSIS)
 #    Download from Google Drive and unzip into TactileNetModified/
 #    You should end up with: TactileNetModified/pix2pix_baseline/
+
+# 4) Download the Images Dataset (REQUIRED BEFORE RUNNING TESTS/ANALYSIS)
+#    Download from Google Drive and save into instruct_reward_model/
+#    You should end up with:
+#       TactileNetModified/instruct_reward_model/train/  (containing training_dataset/)
+#       TactileNetModified/instruct_reward_model/test/   (containing test_dataset/)
+
 ```
 
 **Training:**
