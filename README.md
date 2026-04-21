@@ -1,10 +1,10 @@
-# Instruct Reward Model — Training & Evaluation
+# Instruct Reward Model - Training & Evaluation
 
 This repository contains code and assets to train, test, and analyze an **instruction-conditioned reward model** that combines CLIP and LPIPS signals. It also includes a **pix2pix** baseline used for comparisons.
 
 ---
 
-## 🔎 Quick Start (TL;DR)
+## 🔎 Quick Start
 
 ```bash
 # 1) Create and activate the Conda environment
